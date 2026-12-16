@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:6164a519-9a4c-458e-8b89-f84c62f32fc6",
+  "serialNumber": "urn:uuid:b84b919e-2372-4b05-99eb-ef25617b823b",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-16T00:09:50+00:00",
+    "timestamp": "2026-12-16T00:14:04+00:00",
     "tools": {
       "components": [
         {
@@ -20,7 +20,7 @@
       ]
     },
     "component": {
-      "bom-ref": "801b5433-22c5-4553-a121-4833a89eb805",
+      "bom-ref": "ac891715-1c79-44a7-b057-5463c707bfe1",
       "type": "application",
       "name": ".",
       "properties": [
@@ -33,7 +33,7 @@
   },
   "components": [
     {
-      "bom-ref": "ca055a7d-aead-4260-888c-447368960e73",
+      "bom-ref": "4ade8e83-517c-4d70-b0aa-309970d79d1f",
       "type": "application",
       "name": "composer.lock",
       "properties": [
@@ -3430,13 +3430,7 @@
   ],
   "dependencies": [
     {
-      "ref": "801b5433-22c5-4553-a121-4833a89eb805",
-      "dependsOn": [
-        "ca055a7d-aead-4260-888c-447368960e73"
-      ]
-    },
-    {
-      "ref": "ca055a7d-aead-4260-888c-447368960e73",
+      "ref": "4ade8e83-517c-4d70-b0aa-309970d79d1f",
       "dependsOn": [
         "pkg:composer/amphp/file@v4.0.0",
         "pkg:composer/brainmaestro/composer-git-hooks@dev-master",
@@ -3455,6 +3449,12 @@
         "pkg:composer/symfony/yaml@v7.4.26",
         "pkg:composer/symplify/easy-coding-standard@12.6.2",
         "pkg:composer/vardumper/dom-orm@v1.5.5"
+      ]
+    },
+    {
+      "ref": "ac891715-1c79-44a7-b057-5463c707bfe1",
+      "dependsOn": [
+        "4ade8e83-517c-4d70-b0aa-309970d79d1f"
       ]
     },
     {
