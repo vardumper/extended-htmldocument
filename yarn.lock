@@ -2413,7 +2413,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "root-workspace-0b6124@workspace:."
   dependencies:
-    esbuild: "npm:^0.28.1"
+    esbuild: "npm:^0.28.2"
     jsdom: "npm:^30.1.3"
     vitepress: "npm:^1.6.4"
   languageName: unknown
