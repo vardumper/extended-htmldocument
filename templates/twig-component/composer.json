@@ -25,19 +25,19 @@
   ],
   "require": {
     "php": "^8.4",
-    "symfony/twig-bundle": "^5.4|^6.0|^7.0|^8.0.4",
-    "symfony/ux-twig-component": "^2.33",
-    "symfony/options-resolver": "^5.4|^6.0|^7.0|^8.0",
-    "vardumper/extended-htmldocument": "^0.2.82"
+    "symfony/twig-bundle": "^5.4|^6.0|^7.0|^8.1.14",
+    "symfony/ux-twig-component": "^2.36.4",
+    "symfony/options-resolver": "^5.4|^6.0|^7.0|^8.2",
+    "vardumper/extended-htmldocument": "^0.2.101"
   },
   "require-dev": {
-    "pestphp/pest": "^4.6.2",
-    "phpunit/phpunit": "^12.5.22",
-    "phpstan/phpstan": "^1.12.33",
-    "friendsofphp/php-cs-fixer": "^3.95.1",
+    "pestphp/pest": "^4.7.8",
+    "phpunit/phpunit": "^12.5.33",
+    "phpstan/phpstan": "^1.12.34",
+    "friendsofphp/php-cs-fixer": "^3.95.33",
     "symplify/easy-coding-standard": "^12.6.2",
     "brainmaestro/composer-git-hooks": "@dev",
-    "rector/swiss-knife": "^2.3.5",
+    "rector/swiss-knife": "^2.7.0",
     "phpmd/phpmd": "^2.15"
   },
   "autoload": {
